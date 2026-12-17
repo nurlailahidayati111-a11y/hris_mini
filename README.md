@@ -1,2 +1,2 @@
-# Ailene_Modul_Cuti
+# hris_mini
 Aplikasi pembuatan Cuti Karyawan
